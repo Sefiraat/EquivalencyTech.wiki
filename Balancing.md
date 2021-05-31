@@ -30,7 +30,7 @@ If you allow the purchase of hoppers, but at an inflated value as a gating mecha
 For a list of valid material names, please see [this link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 ## Burn Rate
-In the Config.yml there is a burn rate. By default this is set to 0.
+In the Config.yml there is a burn rate. By default this is set to 0. This number can be set to anything between 0 and 99 inclusive.
 
 Burn rate is the % of EMC lost when condensing an item. The best way to think of this is the way that, in most Shop plugins, the sell price is normally lower than the buy price. 
 
