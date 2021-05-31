@@ -29,6 +29,17 @@ If you allow the purchase of hoppers, but at an inflated value as a gating mecha
 
 For a list of valid material names, please see [this link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
+## Burn Rate
+In the Config.yml there is a burn rate. By default this is set to 0.
+
+Burn rate is the % of EMC lost when condensing an item. The best way to think of this is the way that, in most Shop plugins, the sell price is normally lower than the buy price. 
+
+Setting this above 0 with both add consequences to mass synthesizing items and can help balance an economy with an Admin shop. There will never be a perfect way to do this but if your shop sell prices are half of your buy prices, a burn rate of 50% should be as balanced as a player buying/selling from the shop.
+
+Remember that the burn rate is a unrewarding game mechanic from a player's perspective.
+
+Condensator Chests are not yet implemented but are indended to have their own burn rate to offset the ease of it being automatic. When this is released, the rate will a % of the value AFTER this global burn rate
+
 ## Special Notes
 Nearly all custom crafts this plugin adds are directly tied to the EMC cost of Coal. If you want the Transmutation Orb to be harder to make using EMC, up the price of coal (a little goes a long way). This doesnt effect manual crafting.
 
