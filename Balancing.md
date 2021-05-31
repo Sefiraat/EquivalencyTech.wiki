@@ -1,0 +1,36 @@
+## The following is very important.
+
+**_This plugin could very well ruin your economy if you install without reading_**
+
+EMC lets your players turn items into other items. This can be problematic for servers that have a high focus on their economy. 
+But everything will be fine if the EMC values are looked at and ammended correctly.
+In the Config.yml, server owners have the power to change almost everything about these values.
+
+To start with, you should know the way EMC is calculated.
+
+## Base Items
+All items in the Config.yml are considered BASE. These items are all, by default, uncraftable in minecraft.
+You can change the BASE value
+Setting a BASE item in the config to 0 will mean it cannot be condensed/synthesized
+
+**_DO NOT REMOVE ITEMS FROM THE CONFIG FILE - SET THEM TO 0!_**
+
+## Derived Items
+All items that are **NOT** in Config.yml are calculated using the EMC values of their ingredients. If any ingredient at any point in the chain is not EMC-able, then neither will the final product. For example, if you make DIAMOND 0 then DIAMOND_BLOCK would not be condenseable or synthesizable.
+
+If a recipe has multiple ways of crafting the end result, the lowest EMC value is the one that is considered.
+
+If you have a need for a derrived item to have a different value, or to not be EMC-able, you can add the material name to the bottom of the EMC_VALUE.BASE list with a 0 or your desired value. 
+
+For example, many servers limit hoppers by making them not craftable. To stop hoppers being added, you can add HOPPER: 0 to the list. 
+If you allow the purchase of hoppers, but at an inflated value as a gating mechanism, you can add HOPPER: 50000.
+
+![](https://github.com/Sefiraat/EquivalencyTech/blob/master/images/wiki/wiki_eco_hopper.png?raw=true)
+
+For a list of valid material names, please see [this link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+
+## Special Notes
+Nearly all custom crafts this plugin adds are directly tied to the EMC cost of Coal. If you want the Transmutation Orb to be harder to make using EMC, up the price of coal (a little goes a long way). This doesnt effect manual crafting.
+
+## Summary
+Take care and make sure you are happy with the EMC values and rates **BEFORE** putting this into a live environment. Ultimately the choice for the EMC base rates and which items are EMC-able are down to you as the server owner.
