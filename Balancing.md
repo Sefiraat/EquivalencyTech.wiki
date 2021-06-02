@@ -38,12 +38,12 @@ Setting this above 0 will both add consequences to mass synthesizing items and c
 
 Remember that the burn rate is a unrewarding game mechanic from a player's perspective.
 
-Condensator Chests are not yet implemented but are indended to have their own burn rate to offset the ease of it being automatic. When this is released, the rate will a % of the value AFTER this global burn rate
+Dissolution Chests are not yet implemented but are indended to have their own burn rate to offset the ease of it being automatic. When this is released, the rate will a % of the value AFTER this global burn rate
 
 ## Special Notes
 Nearly all custom crafts this plugin adds are directly tied to the EMC cost of Coal. If you want the Transmutation Orb to be harder to make using EMC, up the price of coal (a little goes a long way). This doesnt effect manual crafting.
 
-EMC2 is a Slimefun addon from Seggan, a member of the Slimefun Addon Community. It's another plugin designed to bring an EMC-style element (Quark-Gluon Plasma) into minecraft. The EMC values between that plugin and this do not, by default, match up. This can and will cause exploits if unchecked. If your server is a Slimefun focused server, you may be better off adding EMC2 and not this plugin or else ensuring the values in `Config.yml` match up with those from EMC2. If your server does not have Slimefun installed, you can ignore this.
+[EMC2](https://github.com/Seggan/EMC2) is a Slimefun addon from Seggan, a member of the Slimefun Addon Community. It's another plugin designed to bring an EMC-style element (Quark-Gluon Plasma) into minecraft. The EMC values between that plugin and this do not, by default, match up. This can and will cause exploits if unchecked. If your server is a Slimefun focused server, you may be better off adding EMC2 and not this plugin or else ensuring the values in `Config.yml` match up with those from EMC2. If your server does not have Slimefun installed, you can ignore this.
 
 ## Summary
 Take care and make sure you are happy with the EMC values and rates **BEFORE** putting this into a live environment. Ultimately the choice for the EMC base rates and which items are EMC-able are down to you as the server owner.
