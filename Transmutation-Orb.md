@@ -1,7 +1,12 @@
 The Transmutation Orb is a wonderfully simple item yet remarkably powerful.
 
-It is the primary (and only with version 1.0.0) way to condense and synthesize items.
-To craft the Orb, see [Crafting](https://github.com/Sefiraat/EquivalencyTech/wiki/Crafting)
+It is the primary way to condense and synthesize items.
+
+| **Recipe** | ![](https://github.com/Sefiraat/EquivalencyTech/blob/master/images/wiki/wiki_craft_orb.png?raw=true) |
+| ---- | ---- |
+| **EMC Value (Vanilla)** | 1262176 |
+
+For more information on crafting, see [Crafting](https://github.com/Sefiraat/EquivalencyTech/wiki/Crafting)
 
 # GUI
 To open the Orb, simply right click it to open the Orb's GUI.
