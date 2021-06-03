@@ -10,3 +10,5 @@ Any items placed, hopped or sent via Slimefun's Cargo network will be disolved i
 Items dissolved in this manner are added to the player's learned items and can be recalled through the Transmutation Orb.
 
 Items must a) have an EMC value and b) not have item meta (can't be enchanted, renamed or from an unsupported plugin).
+
+EMC objects must be chunkloaded to function
