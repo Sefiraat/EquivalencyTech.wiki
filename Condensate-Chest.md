@@ -1,6 +1,6 @@
 | **Recipe** | ![](https://github.com/Sefiraat/EquivalencyTech/blob/master/images/wiki/wiki_craft_condensatorchest.png?raw=true) |
 | ---- | ---- |
-| **EMC Value (Vanilla)** | 39272 |
+| **EMC Value (Vanilla)** | 355400 |
 
 **The chest in this craft is a [Dissolution Chest](https://github.com/Sefiraat/EquivalencyTech/wiki/Dissolution-Chest)**
 
